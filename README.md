@@ -1,6 +1,6 @@
 ## Update
 
-- **🚀 Dec 19, 2026: Code released for SFDMNet!!!**
+- **🚀 Dec 18, 2026: Code released for SFDMNet!!!**
 
 ## Installation
 
